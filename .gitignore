@@ -6,3 +6,6 @@ node_modules/*
 /node_modules
 
 pnpm-lock.yaml
+
+# 压缩产物由 GitHub Actions 构建，不纳入版本库；项目内仍可正常引用
+/dist
